@@ -10,26 +10,71 @@
     <title>Startsida - Norrfärd</title>
 </head>
 <body>
-    <header>
+<header>
         <!-- Logotyp med inbyggd länk till startsidan-->
-         <a href="index.html">
-            <img src="images/logo.svg" alt="Norrfärd - startsida">
-         </a>
-        
-        <!--Knapp Mina sidor-->
-        <button>Mina sidor</button>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.svg" alt="Norrfärd - startsida">
+            </a>
+        </div>
 
-         <!-- Navigation/Meny -->
-         <button class="menu-toggle">☰</button>
+        <div class="header-actions">
+            <!--Knapp Mina sidor-->
+            <a href="my-pages" class="header-action">
+                <img src="icons/user-round.svg" alt="" class="icon icon-cream">
+                Mina sidor
+            </a>
+
+            <!-- Navigation/Meny -->
+            <button class="header-action menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+                <img id="menu-icon" src="icons/menu.svg" alt="" class="icon icon-cream">
+                <span id="menu-text">Meny</span>
+            </button>
+        </div>
         <nav class="menu">
             <ul>
-                <li><a href="index.html">Startsida</a></li>
-                <li><a href="booking.html">Boka resa</a></li>
-                <li><a href="my-travels.html">Mina resor</a></li>
-                <li><a href="info.html">Så fungerar färdtjänst</a></li>
-                <li><a href="price.html">Priser och betalning</a></li>
-                <li><a href="apply.html">Ansök om färdtjänst</a></li>
-                <li><a href="contact.html">Kontakt och hjälp</a></li>
+                <li>
+                    <a href="index.html">
+                        Startsida
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="booking.html">
+                        Boka resa
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="my-travels.html">
+                        Mina resor
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="info.html">
+                        Så fungerar färdtjänst
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="price.html">
+                        Priser och betalning
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="apply.html">
+                        Ansök om färdtjänst
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
+                <li>
+                    <a href="contact.html">
+                        Kontakt och hjälp
+                        <img src="icons/chevron-right.svg" alt="" class="icon icon-cream">
+                    </a>
+                </li>
             </ul>
         </nav>
 

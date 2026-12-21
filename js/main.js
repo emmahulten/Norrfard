@@ -3,6 +3,8 @@
 // --- 1. DOM-referenser ---
 const menuBtn = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".menu");
+const menuIcon = document.querySelector("#menu-icon");
+const menuText = document.querySelector("#menu-text");
 
 // --- 2. Variabler ---
 
@@ -10,9 +12,13 @@ const menu = document.querySelector(".menu");
 
 menuBtn.addEventListener("click", () => {
     if (menu.classList.toggle("open")){
-        menuBtn.textContent = "✕";
+        menuIcon.src = "icons/x.svg";
+        menuText.textContent = "Stäng";
+        menuBtn.setAttribute("aria-expanded", "true");
     } else {
-        menuBtn.textContent = "☰";
+        menuIcon.src = "icons/menu.svg";
+        menuText.textContent = "Meny";
+        menuBtn.setAttribute("aria-expanded", "false");
     }
 });
 

@@ -15,41 +15,178 @@
     --- 2. Grundregler --- 
 */
 
+* {
+    box-sizing: border-box;
+}
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+
+/* Gemensam styling för knappar */ 
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.5rem 1.5rem;
+    min-height: 44px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer; 
+}
+
+/* Primär knapp*/
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* Ikoner */
+.icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.icon-cream {
+    filter: invert(92%) sepia(4%) saturate(981%) hue-rotate(322deg) brightness(110%) contrast(94%);
+}
 
 /* 
     --- 3. Header och navigation --- 
 */
 
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem;
+    position: relative;
+
+
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.header-action {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+
+    background: none;
+    border: none; 
+    padding: 0; 
+
+    min-width: 44px;
+    min-height: 44px;
+}
+
+
+
 /* Hamburgemeny */
 .menu-toggle {
-    grid-column: 3;
-    justify-self: center;
     border: none;
     background-color: transparent;
+    color: var(--background-color);
   
     cursor: pointer;
-    font-size: 30px;
+    font-size: 1rem;
 }
 
 .menu {
+    display: none;
     position: absolute;
     top: 100%;
-    width: 90%;
+    left: 0;
+    width: 100%;
+    background-color: var(--background-color);
+    z-index: 100;
     justify-self: center;
-    text-align: center;
+    text-align: left;
+    align-items: center;
     
 
     max-height: 0;
-    overflow: hidden;
+    overflow: hidden; 
 }
 
 /* Visar meny när klassen open läggs till */
 .menu.open {
-    max-height: 500px;
+    display: block;
+    max-height: 800px;
+    
 }
 
 .menu ul {
     list-style: none;
+    margin: 0;
     padding: 0;
+}
+
+
+/* Navigeringslänkar */
+.menu a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 0.25rem auto;
+    padding: 1.5rem 2rem;
+    min-height: 60px;
+    width: 95%;
+    
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-decoration: none; 
+}
+
+
+/* 
+    --- 4. Footer --- 
+*/
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+
+
+/* 
+    --- 5. Index --- 
+*/
+
+.hero {
+
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
 }
