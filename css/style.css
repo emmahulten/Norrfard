@@ -1,0 +1,55 @@
+/* 
+    --- 1. Variabler --- 
+*/
+
+:root {
+    --primary-color: #193E35;
+    --secondary-color: #DCE8DF;
+    --background-color: #F8F6F0;
+    --accent-color: #EABF65;
+    --text-color: black;
+    --surface-color: white;
+}
+
+/* 
+    --- 2. Grundregler --- 
+*/
+
+
+
+/* 
+    --- 3. Header och navigation --- 
+*/
+
+/* Hamburgemeny */
+.menu-toggle {
+    grid-column: 3;
+    justify-self: center;
+    border: none;
+    background-color: transparent;
+  
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.menu {
+    position: absolute;
+    top: 100%;
+    width: 90%;
+    justify-self: center;
+    text-align: center;
+    
+
+    max-height: 0;
+    overflow: hidden;
+}
+
+/* Visar meny när klassen open läggs till */
+.menu.open {
+    max-height: 500px;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
